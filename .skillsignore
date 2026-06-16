@@ -1,0 +1,8 @@
+# Files to exclude when installing this skill via the Skills CLI.
+# These are repository and publishing artifacts, not required by the skill runtime.
+README.md
+.gitignore
+.npmignore
+.skillsignore
+PUBLISHING.md
+node_modules/

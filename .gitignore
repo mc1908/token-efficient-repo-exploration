@@ -1,0 +1,4 @@
+# Local editor and packaging noise
+.vscode/
+node_modules/
+dist/
